@@ -1,0 +1,6569 @@
+{
+  "executedAt": "2026-12-19T05:17:43.835Z",
+  "framesTested": 2191,
+  "fps": 30,
+  "durationTestedSec": 73,
+  "validators": {
+    "world": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "propInstanceCount": 59,
+      "propCueCount": 44,
+      "issues": []
+    },
+    "production": {
+      "ok": false,
+      "errorCount": 11,
+      "warningCount": 0,
+      "issues": [
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_kibo",
+          "message": "Bundle folder karakter permanen Kibo belum lengkap di disk (7 file hilang: characters/char-1797480322252-b4imh/character.json, characters/char-1797480322252-b4imh/manifest.json, characters/char-1797480322252-b4imh/materials/material-config.json, characters/char-1797480322252-b4imh/clothing/clothing-spec.json, characters/char-1797480322252-b4imh/accessories/accessory-spec.json, characters/char-1797480322252-b4imh/r15/r15-rig-spec.json, characters/char-1797480322252-b4imh/hair.glb). Binary rambut terverifikasi tersedia di /assets/hair/Rambut_Perak.glb (SHA-256 sama dengan Rambut_Perak.glb library). Profil terkunci Kibo tidak diubah (expression master: \"senyum\"; baseline shot episode: \"netral\")."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_banu",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"vintage_plaid_streetwear\" & tanpa GLB rambut): [Hair] Rambut cokelat tua #493B36, pendek side-part kanan, tinggi 8 cm, sisi 2 cm, matte; [Outfit] Jaket denim #527489 (panjang 58 cm, lengan 55 cm), kaus krem #E5D6BB, celana chino #71614D, sepatu kanvas #6C4435; [Aksesori] Jam tangan hitam 4 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_mira",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"yellow_blue_raglan_88\" & tanpa GLB rambut): [Hair] Bob sebahu #694637, belah tengah, panjang 28 cm dari puncak, ujung inward, matte; [Outfit] Blus mustard #B88A42 52 cm, apron kain #C5A58A 65 cm, celana navy #394858, sepatu flat #785D48; [Aksesori] Topi kanvas #E0C9A0 diameter 29 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_sinta",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"navy_hoodie_soft_wide_pants\" & tanpa GLB rambut): [Hair] Sanggul rendah hitam kecokelatan #28252A, diameter sanggul 11 cm, poni samping tipis 12 cm; [Outfit] Kardigan sage #79938A 60 cm, blouse putih gading #F2EBDB, rok lurus #4C5968 65 cm, flat hitam #30323A; [Aksesori] Kacamata rectangular #4A3A30 13 cm, Kartu staf 8x5 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_bram",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"black_ny_layered_streetwear\" & tanpa GLB rambut): [Hair] Rambut abu arang #565960 dengan pelipis #A1A4A9, side sweep rapi, tinggi 7 cm, belakang 4 cm; [Outfit] Setelan jas navy #26364F panjang 70 cm, kemeja #F3F0E9, dasi burgundy #8A3E42, celana navy #26364F, loafer #322B28; [Aksesori] Pin emas matte #C7A158 2 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_jati",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"black_flame_hoodie\" & tanpa GLB rambut): [Hair] Crop pendek #303849, tinggi 4 cm, sisi 1,5 cm (sebagian tertutup helm); [Outfit] Rompi reflektif oranye #D77E2D 60 cm strip #D8DBCA, kaus abu #555C63, celana kerja #3C4953, sepatu bot #3B332F; [Aksesori] Helm safety #E2B84B diameter 28 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_tegar",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"navy_hoodie_soft_wide_pants\" & tanpa GLB rambut): [Hair] Crew cut #50423A, tinggi 3 cm; [Outfit] Polo biru tua #355D72 58 cm, celana cargo kelabu #686B64, safety shoes #323438; [Aksesori] Topi bill kanvas #6A777D, Sabuk cokelat #6B4E39."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_dara",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"pink_sweater_baggy_denim\" & tanpa GLB rambut): [Hair] Rambut auburn #815348, lob rapi 25 cm, belah samping kiri; [Outfit] Blazer burgundy #73464B 57 cm, blouse ivory #F4EADB, celana tailored #46484F, flat #584548; [Aksesori] Jepit #D6B36C 4 cm, Name tag #D6B36C 6x2 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_rafi",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"black_ny_layered_streetwear\" & tanpa GLB rambut): [Hair] Wavy fringe #3B3330, tinggi 9 cm, poni miring 11 cm, sisi 4 cm; [Outfit] Kemeja biru muda #9EB8C6 lengan panjang 56 cm, celana charcoal #444850, loafer hitam #2D2C30; [Aksesori] Kacamata kotak gelap 14 cm, Koper abu."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_vina",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"pink_sweater_baggy_denim\" & tanpa GLB rambut): [Hair] Rambut hitam #292A31 panjang 38 cm, layer tipis dan curtain bangs, ujung matte; [Outfit] Sweater dusty rose #C18D93 55 cm, rok denim #647889 68 cm, sneakers cream #E8DBBF; [Aksesori] Sling bag hijau #7D9482 22x16 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_nino",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"yellow_blue_raglan_88\" & tanpa GLB rambut): [Hair] Rambut pirang gelap #A38B62, messy fringe tinggi 8 cm, poni 10 cm, sisi 3 cm; [Outfit] Hoodie olive #778260 52 cm, celana pendek #675C4C 39 cm, kaus kaki gading #E6DCCA, sneakers #72828B; [Aksesori] Ransel #A7804F 30x23x12 cm."
+        },
+        {
+          "severity": "info",
+          "scope": "shot",
+          "shotId": "shot_06",
+          "message": "Shot lingkungan (0 pemeran) — valid untuk pratinjau P2.1."
+        },
+        {
+          "severity": "info",
+          "scope": "shot",
+          "shotId": "shot_17",
+          "message": "Shot lingkungan (0 pemeran) — valid untuk pratinjau P2.1."
+        }
+      ]
+    },
+    "camera": {
+      "ok": true,
+      "readyCount": 17,
+      "notReadyCount": 0,
+      "blockedCount": 0,
+      "warningCount": 2,
+      "errorCount": 0,
+      "warnings": [
+        {
+          "severity": "warning",
+          "code": "line_of_action_180",
+          "shotId": "shot_11",
+          "message": "Shot \"Shot 11 — Tugas tampak mudah\" melintasi garis aksi 180° antara Kibo dan Lumi."
+        },
+        {
+          "severity": "warning",
+          "code": "line_of_action_180",
+          "shotId": "shot_12",
+          "message": "Shot \"Shot 12 — Lumi menekan saklar\" melintasi garis aksi 180° antara Kibo dan Lumi."
+        }
+      ],
+      "warningsByShotId": {
+        "shot_11": [
+          {
+            "severity": "warning",
+            "code": "line_of_action_180",
+            "shotId": "shot_11",
+            "message": "Shot \"Shot 11 — Tugas tampak mudah\" melintasi garis aksi 180° antara Kibo dan Lumi."
+          }
+        ],
+        "shot_12": [
+          {
+            "severity": "warning",
+            "code": "line_of_action_180",
+            "shotId": "shot_12",
+            "message": "Shot \"Shot 12 — Lumi menekan saklar\" melintasi garis aksi 180° antara Kibo dan Lumi."
+          }
+        ]
+      }
+    }
+  },
+  "checks": {
+    "maxGroundErrCm": 0,
+    "maxPrematureCompact": 0.0825,
+    "maxPrematureCompactInfo": {
+      "t": 49.77,
+      "shotId": "shot_13",
+      "prop": "p_hotel",
+      "foldRatio": 0.797,
+      "compactRatio": 0.0825
+    },
+    "humanScaleChanges": 0,
+    "shot06MaxActors": 0,
+    "shot17MaxActors": 0,
+    "pHomeFoldRangeShot01_02": [
+      0,
+      1
+    ],
+    "pSchoolFoldRangeShot05": [
+      0,
+      1
+    ],
+    "hotelFoldRangeBeforeP05": [
+      0,
+      0
+    ],
+    "hotelFoldRangeShot13": [
+      0,
+      1
+    ],
+    "bramExpressionsShot08": [
+      "berpikir",
+      "berbicara"
+    ],
+    "kiboExprShot12_15": [
+      "shot_12:curiga",
+      "shot_13:terkejut",
+      "shot_14:curiga",
+      "shot_15:bingung"
+    ],
+    "lumiExprShot12_15": [
+      "shot_12:netral",
+      "shot_13:panik",
+      "shot_14:bingung",
+      "shot_15:bingung"
+    ],
+    "lumiSwitchButton45_2": {
+      "rootPos": {
+        "x": -7200,
+        "y": 0,
+        "z": 755
+      },
+      "buttonAnchor": {
+        "x": -7200,
+        "y": 105,
+        "z": 802
+      },
+      "rootToButton3D": 115.04,
+      "rootToButtonHorizCm": 47,
+      "pressedRatioAt45_2": 0,
+      "pressedRatioAt45_4": 1,
+      "activeAt45_2": true,
+      "activeAt45_4": true,
+      "ikResultsAt45_2": [
+        {
+          "solved": true,
+          "reachFailed": false,
+          "residualCm": 0.69,
+          "hand": "right",
+          "targetCm": {
+            "x": -7200,
+            "y": 105,
+            "z": 802
+          },
+          "effectorCm": {
+            "x": -7199.6576319081105,
+            "y": 104.42210044253503,
+            "z": 801.8237071204193
+          }
+        }
+      ]
+    },
+    "reachFailureCount": 0,
+    "reachFailureDetails": [],
+    "blockedEventSummary": [],
+    "cameraWarningSummary": [],
+    "outOfFrameCount": 0,
+    "outOfFrameSample": [],
+    "deterministicSeekReplay": true,
+    "seekDiffs": [],
+    "cargoAt66": {
+      "t": 66.6,
+      "boxes": [
+        {
+          "id": "p_box_1",
+          "visible": true,
+          "parent": "p_truck",
+          "owner": null,
+          "worldPos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "dims": null
+        },
+        {
+          "id": "p_box_2",
+          "visible": true,
+          "parent": "p_truck",
+          "owner": null,
+          "worldPos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "dims": null
+        },
+        {
+          "id": "p_box_3",
+          "visible": true,
+          "parent": "p_truck",
+          "owner": null,
+          "worldPos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "dims": null
+        },
+        {
+          "id": "p_box_4",
+          "visible": true,
+          "parent": "p_truck",
+          "owner": null,
+          "worldPos": {
+            "x": -8335,
+            "y": 74,
+            "z": -1050
+          },
+          "dims": null
+        }
+      ],
+      "overlaps": []
+    },
+    "cargoAt70": {
+      "t": 70,
+      "boxes": [
+        {
+          "id": "p_box_1",
+          "visible": true,
+          "parent": "p_truck",
+          "owner": null,
+          "worldPos": {
+            "x": 1900.92,
+            "y": 74,
+            "z": 55
+          },
+          "dims": null
+        },
+        {
+          "id": "p_box_2",
+          "visible": true,
+          "parent": "p_truck",
+          "owner": null,
+          "worldPos": {
+            "x": 1900.92,
+            "y": 74,
+            "z": 0
+          },
+          "dims": null
+        },
+        {
+          "id": "p_box_3",
+          "visible": true,
+          "parent": "p_truck",
+          "owner": null,
+          "worldPos": {
+            "x": 1900.92,
+            "y": 74,
+            "z": -55
+          },
+          "dims": null
+        },
+        {
+          "id": "p_box_4",
+          "visible": true,
+          "parent": "p_truck",
+          "owner": null,
+          "worldPos": {
+            "x": 1975.92,
+            "y": 74,
+            "z": 0
+          },
+          "dims": null
+        }
+      ],
+      "overlaps": []
+    }
+  },
+  "truckTrackSamples": [
+    {
+      "t": 67,
+      "truckPos": {
+        "x": 800,
+        "y": 0,
+        "z": 0
+      },
+      "doorOpenRatio": 0,
+      "driving": true,
+      "b1": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 590,
+          "y": 74,
+          "z": 55
+        }
+      },
+      "b2": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 590,
+          "y": 74,
+          "z": 0
+        }
+      },
+      "b3": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 590,
+          "y": 74,
+          "z": -55
+        }
+      },
+      "b4": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 665,
+          "y": 74,
+          "z": 0
+        }
+      }
+    },
+    {
+      "t": 68,
+      "truckPos": {
+        "x": 1236.97,
+        "y": 0,
+        "z": 0
+      },
+      "doorOpenRatio": 0,
+      "driving": true,
+      "b1": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1026.97,
+          "y": 74,
+          "z": 55
+        }
+      },
+      "b2": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1026.97,
+          "y": 74,
+          "z": 0
+        }
+      },
+      "b3": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1026.97,
+          "y": 74,
+          "z": -55
+        }
+      },
+      "b4": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1101.97,
+          "y": 74,
+          "z": 0
+        }
+      }
+    },
+    {
+      "t": 69,
+      "truckPos": {
+        "x": 1673.95,
+        "y": 0,
+        "z": 0
+      },
+      "doorOpenRatio": 0,
+      "driving": true,
+      "b1": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1463.95,
+          "y": 74,
+          "z": 55
+        }
+      },
+      "b2": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1463.95,
+          "y": 74,
+          "z": 0
+        }
+      },
+      "b3": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1463.95,
+          "y": 74,
+          "z": -55
+        }
+      },
+      "b4": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1538.95,
+          "y": 74,
+          "z": 0
+        }
+      }
+    },
+    {
+      "t": 70,
+      "truckPos": {
+        "x": 2110.92,
+        "y": 0,
+        "z": 0
+      },
+      "doorOpenRatio": 0,
+      "driving": true,
+      "b1": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1900.92,
+          "y": 74,
+          "z": 55
+        }
+      },
+      "b2": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1900.92,
+          "y": 74,
+          "z": 0
+        }
+      },
+      "b3": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1900.92,
+          "y": 74,
+          "z": -55
+        }
+      },
+      "b4": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 1975.92,
+          "y": 74,
+          "z": 0
+        }
+      }
+    },
+    {
+      "t": 71,
+      "truckPos": {
+        "x": 2547.9,
+        "y": 0,
+        "z": 0
+      },
+      "doorOpenRatio": 0,
+      "driving": true,
+      "b1": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 2337.9,
+          "y": 74,
+          "z": 55
+        }
+      },
+      "b2": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 2337.9,
+          "y": 74,
+          "z": 0
+        }
+      },
+      "b3": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 2337.9,
+          "y": 74,
+          "z": -55
+        }
+      },
+      "b4": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 2412.9,
+          "y": 74,
+          "z": 0
+        }
+      }
+    },
+    {
+      "t": 72,
+      "truckPos": {
+        "x": 2984.87,
+        "y": 0,
+        "z": 0
+      },
+      "doorOpenRatio": 0,
+      "driving": true,
+      "b1": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 2774.87,
+          "y": 74,
+          "z": 55
+        }
+      },
+      "b2": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 2774.87,
+          "y": 74,
+          "z": 0
+        }
+      },
+      "b3": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 2774.87,
+          "y": 74,
+          "z": -55
+        }
+      },
+      "b4": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 2849.87,
+          "y": 74,
+          "z": 0
+        }
+      }
+    },
+    {
+      "t": 73,
+      "truckPos": {
+        "x": 7800,
+        "y": 0,
+        "z": -800
+      },
+      "doorOpenRatio": 0,
+      "driving": false,
+      "b1": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 7590,
+          "y": 74,
+          "z": -745
+        }
+      },
+      "b2": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 7590,
+          "y": 74,
+          "z": -800
+        }
+      },
+      "b3": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 7590,
+          "y": 74,
+          "z": -855
+        }
+      },
+      "b4": {
+        "vis": true,
+        "parent": "p_truck",
+        "pos": {
+          "x": 7665,
+          "y": 74,
+          "z": -800
+        }
+      }
+    }
+  ],
+  "snapshots": [
+    {
+      "label": "seam_p04_end",
+      "t": 34.95,
+      "shotId": "shot_09",
+      "cam": {
+        "pos": {
+          "x": -11000,
+          "y": 5675,
+          "z": -22558
+        },
+        "target": {
+          "x": -11000,
+          "y": 300,
+          "z": 0
+        },
+        "fovDeg": 83.97,
+        "farCm": 55000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -14900,
+            "y": 0,
+            "z": 510
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.325,
+            "ndcY": -0.005,
+            "depthCm": 23737.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.325,
+            "ndcY": -0.003,
+            "depthCm": 23729.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_mira",
+          "pos": {
+            "x": -14342.6,
+            "y": 0,
+            "z": 510
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.278,
+            "ndcY": -0.005,
+            "depthCm": 23737.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.278,
+            "ndcY": -0.003,
+            "depthCm": 23729.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_sinta",
+          "pos": {
+            "x": -10900,
+            "y": 0,
+            "z": 600
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.008,
+            "ndcY": -0.004,
+            "depthCm": 23825.3,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.008,
+            "ndcY": -0.002,
+            "depthCm": 23817.2,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": false
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -14842.76,
+            "y": 124,
+            "z": 510
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": "cast_banu",
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -14620,
+            "y": 0,
+            "z": 580
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -10840.87,
+            "y": 118.84,
+            "z": 599.51
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": "cast_sinta",
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_10_start",
+      "t": 35,
+      "shotId": "shot_10",
+      "cam": {
+        "pos": {
+          "x": -9238,
+          "y": 223,
+          "z": -2393
+        },
+        "target": {
+          "x": -8310,
+          "y": 110,
+          "z": -950
+        },
+        "fovDeg": 58.72,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -8570,
+            "y": 0,
+            "z": -760
+          },
+          "yaw": 135,
+          "expr": "netral",
+          "motions": [
+            "idle"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.584,
+            "ndcY": -0.034,
+            "depthCm": 1740.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.584,
+            "ndcY": 0.001,
+            "depthCm": 1738.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -8400,
+            "y": 0,
+            "z": -690
+          },
+          "yaw": 160,
+          "expr": "senang",
+          "motions": [
+            "idle"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.361,
+            "ndcY": -0.022,
+            "depthCm": 1891.3,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.362,
+            "ndcY": 0.011,
+            "depthCm": 1889,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_tegar",
+          "pos": {
+            "x": -8050,
+            "y": 0,
+            "z": -720
+          },
+          "yaw": 230,
+          "expr": "netral",
+          "motions": [
+            "idle"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.145,
+            "ndcY": -0.011,
+            "depthCm": 2055,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.145,
+            "ndcY": 0.019,
+            "depthCm": 2052.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": false
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8535.93,
+            "y": 58.66,
+            "z": -728.33
+          },
+          "rot": {
+            "x": 0,
+            "y": 135,
+            "z": 0
+          },
+          "owner": "cast_kibo",
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -14620,
+            "y": 0,
+            "z": 580
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": "cast_sinta",
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_10_b2_attach",
+      "t": 35.75,
+      "shotId": "shot_10",
+      "cam": {
+        "pos": {
+          "x": -9238,
+          "y": 223,
+          "z": -2393
+        },
+        "target": {
+          "x": -8310,
+          "y": 110,
+          "z": -950
+        },
+        "fovDeg": 58.72,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -8570,
+            "y": 0,
+            "z": -760
+          },
+          "yaw": 135,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.584,
+            "ndcY": -0.034,
+            "depthCm": 1740.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.584,
+            "ndcY": 0.001,
+            "depthCm": 1738.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -8400,
+            "y": 0,
+            "z": -690
+          },
+          "yaw": 160,
+          "expr": "senang",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.361,
+            "ndcY": -0.022,
+            "depthCm": 1891.3,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.362,
+            "ndcY": 0.011,
+            "depthCm": 1889,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_tegar",
+          "pos": {
+            "x": -8050,
+            "y": 0,
+            "z": -720
+          },
+          "yaw": 230,
+          "expr": "netral",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.145,
+            "ndcY": -0.011,
+            "depthCm": 2055,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.145,
+            "ndcY": 0.019,
+            "depthCm": 2052.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": false
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8531.2,
+            "y": 116.59,
+            "z": -798.8
+          },
+          "rot": {
+            "x": 0,
+            "y": 135,
+            "z": 0
+          },
+          "owner": "cast_kibo",
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8359.64,
+            "y": 58.16,
+            "z": -680.57
+          },
+          "rot": {
+            "x": 0,
+            "y": 160,
+            "z": 0
+          },
+          "owner": "cast_lumi",
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": "cast_sinta",
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_10_b1_cargo",
+      "t": 38,
+      "shotId": "shot_10",
+      "cam": {
+        "pos": {
+          "x": -9238,
+          "y": 223,
+          "z": -2393
+        },
+        "target": {
+          "x": -8310,
+          "y": 110,
+          "z": -950
+        },
+        "fovDeg": 58.72,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -8570,
+            "y": 0,
+            "z": -760
+          },
+          "yaw": 135,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.584,
+            "ndcY": -0.034,
+            "depthCm": 1740.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.584,
+            "ndcY": 0.001,
+            "depthCm": 1738.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -8400,
+            "y": 0,
+            "z": -690
+          },
+          "yaw": 160,
+          "expr": "senang",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.361,
+            "ndcY": -0.022,
+            "depthCm": 1891.3,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.362,
+            "ndcY": 0.011,
+            "depthCm": 1889,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_tegar",
+          "pos": {
+            "x": -8050,
+            "y": 0,
+            "z": -720
+          },
+          "yaw": 230,
+          "expr": "netral",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.145,
+            "ndcY": -0.011,
+            "depthCm": 2055,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.145,
+            "ndcY": 0.019,
+            "depthCm": 2052.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": false
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8339.43,
+            "y": 92.34,
+            "z": -751.94
+          },
+          "rot": {
+            "x": 0,
+            "y": 160,
+            "z": 0
+          },
+          "owner": "cast_lumi",
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": "cast_sinta",
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_10_end",
+      "t": 38.95,
+      "shotId": "shot_10",
+      "cam": {
+        "pos": {
+          "x": -9238,
+          "y": 223,
+          "z": -2393
+        },
+        "target": {
+          "x": -8310,
+          "y": 110,
+          "z": -950
+        },
+        "fovDeg": 58.72,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -8570,
+            "y": 0,
+            "z": -760
+          },
+          "yaw": 135,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.584,
+            "ndcY": -0.034,
+            "depthCm": 1740.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.584,
+            "ndcY": 0.001,
+            "depthCm": 1738.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -8400,
+            "y": 0,
+            "z": -690
+          },
+          "yaw": 160,
+          "expr": "senang",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.361,
+            "ndcY": -0.022,
+            "depthCm": 1891.3,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.362,
+            "ndcY": 0.011,
+            "depthCm": 1889,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_tegar",
+          "pos": {
+            "x": -8050,
+            "y": 0,
+            "z": -720
+          },
+          "yaw": 230,
+          "expr": "netral",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.145,
+            "ndcY": -0.011,
+            "depthCm": 2055,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.145,
+            "ndcY": 0.019,
+            "depthCm": 2052.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": false
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_11_mid",
+      "t": 41,
+      "shotId": "shot_11",
+      "cam": {
+        "pos": {
+          "x": -8395,
+          "y": 185,
+          "z": 320
+        },
+        "target": {
+          "x": -8395,
+          "y": 110,
+          "z": -720
+        },
+        "fovDeg": 54.43,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -8500,
+            "y": 0,
+            "z": -650
+          },
+          "yaw": 70,
+          "expr": "senang",
+          "motions": [
+            "nod"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.372,
+            "ndcY": -0.08,
+            "depthCm": 975.4,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.373,
+            "ndcY": -0.01,
+            "depthCm": 972.9,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -8290,
+            "y": 0,
+            "z": -650
+          },
+          "yaw": 330,
+          "expr": "senang",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.372,
+            "ndcY": -0.08,
+            "depthCm": 975.4,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.373,
+            "ndcY": -0.01,
+            "depthCm": 972.9,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": false
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_12_start",
+      "t": 43.05,
+      "shotId": "shot_12",
+      "cam": {
+        "pos": {
+          "x": -7780,
+          "y": 185,
+          "z": 0
+        },
+        "target": {
+          "x": -7180,
+          "y": 120,
+          "z": 820
+        },
+        "fovDeg": 54.43,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 725.75
+          },
+          "yaw": 0,
+          "expr": "netral",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [
+            {
+              "solved": true,
+              "reachFailed": false,
+              "residualCm": 83.86,
+              "hand": "right",
+              "targetCm": {
+                "x": -7200,
+                "y": 105,
+                "z": 802
+              },
+              "effectorCm": {
+                "x": -7240.780247862046,
+                "y": 59.0967691013406,
+                "z": 744.8868226817831
+              }
+            }
+          ],
+          "projMid": {
+            "ndcX": -0.146,
+            "ndcY": -0.105,
+            "depthCm": 933.3,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.147,
+            "ndcY": -0.033,
+            "depthCm": 931.1,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7480,
+            "y": 0,
+            "z": 550
+          },
+          "yaw": 20,
+          "expr": "curiga",
+          "motions": [
+            "look_turn"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.456,
+            "ndcY": -0.218,
+            "depthCm": 626.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.458,
+            "ndcY": -0.11,
+            "depthCm": 624.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": false
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_12_press_contact",
+      "t": 45.2,
+      "shotId": "shot_12",
+      "cam": {
+        "pos": {
+          "x": -7780,
+          "y": 185,
+          "z": 0
+        },
+        "target": {
+          "x": -7180,
+          "y": 120,
+          "z": 820
+        },
+        "fovDeg": 54.43,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 755
+          },
+          "yaw": 0,
+          "expr": "netral",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [
+            {
+              "solved": true,
+              "reachFailed": false,
+              "residualCm": 0.69,
+              "hand": "right",
+              "targetCm": {
+                "x": -7200,
+                "y": 105,
+                "z": 802
+              },
+              "effectorCm": {
+                "x": -7199.6576319081105,
+                "y": 104.42210044253503,
+                "z": 801.8237071204193
+              }
+            }
+          ],
+          "projMid": {
+            "ndcX": -0.08,
+            "ndcY": -0.1,
+            "depthCm": 956.9,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.081,
+            "ndcY": -0.029,
+            "depthCm": 954.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7480,
+            "y": 0,
+            "z": 550
+          },
+          "yaw": 20,
+          "expr": "curiga",
+          "motions": [
+            "look_turn"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.456,
+            "ndcY": -0.218,
+            "depthCm": 626.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.458,
+            "ndcY": -0.11,
+            "depthCm": 624.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_12_press_done",
+      "t": 45.4,
+      "shotId": "shot_12",
+      "cam": {
+        "pos": {
+          "x": -7780,
+          "y": 185,
+          "z": 0
+        },
+        "target": {
+          "x": -7180,
+          "y": 120,
+          "z": 820
+        },
+        "fovDeg": 54.43,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 755
+          },
+          "yaw": 0,
+          "expr": "netral",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [
+            {
+              "solved": true,
+              "reachFailed": false,
+              "residualCm": 0.7,
+              "hand": "right",
+              "targetCm": {
+                "x": -7200,
+                "y": 105,
+                "z": 802
+              },
+              "effectorCm": {
+                "x": -7199.6602988617005,
+                "y": 104.4144917939404,
+                "z": 801.8394528479859
+              }
+            }
+          ],
+          "projMid": {
+            "ndcX": -0.08,
+            "ndcY": -0.1,
+            "depthCm": 956.9,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.081,
+            "ndcY": -0.029,
+            "depthCm": 954.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7480,
+            "y": 0,
+            "z": 550
+          },
+          "yaw": 20,
+          "expr": "curiga",
+          "motions": [
+            "look_turn"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.456,
+            "ndcY": -0.218,
+            "depthCm": 626.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.458,
+            "ndcY": -0.11,
+            "depthCm": 624.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_12_after_press",
+      "t": 46.2,
+      "shotId": "shot_12",
+      "cam": {
+        "pos": {
+          "x": -7780,
+          "y": 185,
+          "z": 0
+        },
+        "target": {
+          "x": -7180,
+          "y": 120,
+          "z": 820
+        },
+        "fovDeg": 54.43,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 755
+          },
+          "yaw": 0,
+          "expr": "netral",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [
+            {
+              "solved": true,
+              "reachFailed": false,
+              "residualCm": 0.69,
+              "hand": "right",
+              "targetCm": {
+                "x": -7200,
+                "y": 105,
+                "z": 802
+              },
+              "effectorCm": {
+                "x": -7199.876295411694,
+                "y": 104.32119453861284,
+                "z": 801.9213659827071
+              }
+            }
+          ],
+          "projMid": {
+            "ndcX": -0.08,
+            "ndcY": -0.1,
+            "depthCm": 956.9,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.081,
+            "ndcY": -0.029,
+            "depthCm": 954.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7480,
+            "y": 0,
+            "z": 550
+          },
+          "yaw": 20,
+          "expr": "curiga",
+          "motions": [
+            "look_turn"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.456,
+            "ndcY": -0.218,
+            "depthCm": 626.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.458,
+            "ndcY": -0.11,
+            "depthCm": 624.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_13_start",
+      "t": 47.55,
+      "shotId": "shot_13",
+      "cam": {
+        "pos": {
+          "x": -8110,
+          "y": 299,
+          "z": -510
+        },
+        "target": {
+          "x": -6800,
+          "y": 310,
+          "z": 1450
+        },
+        "fovDeg": 67.38,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7531,
+            "y": 0,
+            "z": 298.5
+          },
+          "yaw": 35,
+          "expr": "terkejut",
+          "motions": [
+            "surprised"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.086,
+            "ndcY": -0.345,
+            "depthCm": 992.9,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.086,
+            "ndcY": -0.292,
+            "depthCm": 993,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -7250.5,
+            "y": 0,
+            "z": 499.1
+          },
+          "yaw": 20,
+          "expr": "panik",
+          "motions": [
+            "surprised"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.312,
+            "ndcY": -0.262,
+            "depthCm": 1315.5,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.312,
+            "ndcY": -0.222,
+            "depthCm": 1315.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_13_mid_fold",
+      "t": 49.3,
+      "shotId": "shot_13",
+      "cam": {
+        "pos": {
+          "x": -8110,
+          "y": 299,
+          "z": -510
+        },
+        "target": {
+          "x": -6800,
+          "y": 310,
+          "z": 1450
+        },
+        "fovDeg": 67.38,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7566,
+            "y": 0,
+            "z": 246
+          },
+          "yaw": 35,
+          "expr": "terkejut",
+          "motions": [
+            "surprised"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.092,
+            "ndcY": -0.368,
+            "depthCm": 929.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.092,
+            "ndcY": -0.312,
+            "depthCm": 929.9,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -7268,
+            "y": 0,
+            "z": 467.6
+          },
+          "yaw": 20,
+          "expr": "panik",
+          "motions": [
+            "surprised"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.327,
+            "ndcY": -0.27,
+            "depthCm": 1279.6,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.327,
+            "ndcY": -0.229,
+            "depthCm": 1279.8,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0.5,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_13_swap_box4",
+      "t": 51.15,
+      "shotId": "shot_13",
+      "cam": {
+        "pos": {
+          "x": -8110,
+          "y": 299,
+          "z": -510
+        },
+        "target": {
+          "x": -6800,
+          "y": 310,
+          "z": 1450
+        },
+        "fovDeg": 67.38,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7570,
+            "y": 0,
+            "z": 240
+          },
+          "yaw": 35,
+          "expr": "terkejut",
+          "motions": [
+            "surprised"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.093,
+            "ndcY": -0.371,
+            "depthCm": 922.6,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.093,
+            "ndcY": -0.314,
+            "depthCm": 922.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -7275,
+            "y": 0,
+            "z": 455
+          },
+          "yaw": 20,
+          "expr": "panik",
+          "motions": [
+            "surprised"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.333,
+            "ndcY": -0.273,
+            "depthCm": 1265.2,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.333,
+            "ndcY": -0.231,
+            "depthCm": 1265.4,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_14_mid",
+      "t": 55.5,
+      "shotId": "shot_14",
+      "cam": {
+        "pos": {
+          "x": -7539,
+          "y": 189,
+          "z": 778
+        },
+        "target": {
+          "x": -6800,
+          "y": 55,
+          "z": 1450
+        },
+        "fovDeg": 51.88,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7040,
+            "y": 0,
+            "z": 1370
+          },
+          "yaw": 75,
+          "expr": "curiga",
+          "motions": [
+            "crouch"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.482,
+            "ndcY": -0.029,
+            "depthCm": 775.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.485,
+            "ndcY": 0.063,
+            "depthCm": 771.2,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -6560,
+            "y": 0,
+            "z": 1370
+          },
+          "yaw": 285,
+          "expr": "bingung",
+          "motions": [
+            "crouch"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.715,
+            "ndcY": 0.066,
+            "depthCm": 1127.8,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.718,
+            "ndcY": 0.13,
+            "depthCm": 1123.1,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_15_reach",
+      "t": 60.5,
+      "shotId": "shot_15",
+      "cam": {
+        "pos": {
+          "x": -7511,
+          "y": 287,
+          "z": 483
+        },
+        "target": {
+          "x": -6800,
+          "y": 70,
+          "z": 1450
+        },
+        "fovDeg": 50.69,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7040,
+            "y": 0,
+            "z": 1370
+          },
+          "yaw": 75,
+          "expr": "bingung",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.54,
+            "ndcY": -0.066,
+            "depthCm": 1015.5,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.543,
+            "ndcY": 0.005,
+            "depthCm": 1009.3,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -6560,
+            "y": 0,
+            "z": 1370
+          },
+          "yaw": 285,
+          "expr": "bingung",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.698,
+            "ndcY": 0.031,
+            "depthCm": 1295.3,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.701,
+            "ndcY": 0.087,
+            "depthCm": 1289.1,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_15_attach_kibo",
+      "t": 62.6,
+      "shotId": "shot_15",
+      "cam": {
+        "pos": {
+          "x": -7511,
+          "y": 287,
+          "z": 483
+        },
+        "target": {
+          "x": -6800,
+          "y": 70,
+          "z": 1450
+        },
+        "fovDeg": 50.69,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -7040,
+            "y": 0,
+            "z": 1370
+          },
+          "yaw": 75,
+          "expr": "bingung",
+          "motions": [
+            "reach",
+            "carry"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.54,
+            "ndcY": -0.066,
+            "depthCm": 1015.5,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.543,
+            "ndcY": 0.005,
+            "depthCm": 1009.3,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -6560,
+            "y": 0,
+            "z": 1370
+          },
+          "yaw": 285,
+          "expr": "bingung",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.698,
+            "ndcY": 0.031,
+            "depthCm": 1295.3,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.701,
+            "ndcY": 0.087,
+            "depthCm": 1289.1,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6983.57,
+            "y": 86.37,
+            "z": 1383.41
+          },
+          "rot": {
+            "x": 0,
+            "y": 75,
+            "z": 0
+          },
+          "owner": "cast_kibo",
+          "parent": null,
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_16_load_box4",
+      "t": 64.5,
+      "shotId": "shot_16",
+      "cam": {
+        "pos": {
+          "x": -9140,
+          "y": 296,
+          "z": -2317
+        },
+        "target": {
+          "x": -8300,
+          "y": 120,
+          "z": -1000
+        },
+        "fovDeg": 57.22,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -8510,
+            "y": 0,
+            "z": -740
+          },
+          "yaw": 145,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.614,
+            "ndcY": -0.036,
+            "depthCm": 1682.6,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.615,
+            "ndcY": 0.002,
+            "depthCm": 1678.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -8280,
+            "y": 0,
+            "z": -710
+          },
+          "yaw": 180,
+          "expr": "netral",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.248,
+            "ndcY": -0.016,
+            "depthCm": 1830.7,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.248,
+            "ndcY": 0.019,
+            "depthCm": 1826.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_tegar",
+          "pos": {
+            "x": -8050,
+            "y": 0,
+            "z": -740
+          },
+          "yaw": 220,
+          "expr": "netral",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.12,
+            "ndcY": -0.005,
+            "depthCm": 1928.4,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.12,
+            "ndcY": 0.028,
+            "depthCm": 1924.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 1,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8335,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_16_doors_closing",
+      "t": 66.15,
+      "shotId": "shot_16",
+      "cam": {
+        "pos": {
+          "x": -9140,
+          "y": 296,
+          "z": -2317
+        },
+        "target": {
+          "x": -8300,
+          "y": 120,
+          "z": -1000
+        },
+        "fovDeg": 57.22,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -8510,
+            "y": 0,
+            "z": -740
+          },
+          "yaw": 145,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.614,
+            "ndcY": -0.036,
+            "depthCm": 1682.6,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.615,
+            "ndcY": 0.002,
+            "depthCm": 1678.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -8280,
+            "y": 0,
+            "z": -710
+          },
+          "yaw": 180,
+          "expr": "netral",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.248,
+            "ndcY": -0.016,
+            "depthCm": 1830.7,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.248,
+            "ndcY": 0.019,
+            "depthCm": 1826.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_tegar",
+          "pos": {
+            "x": -8050,
+            "y": 0,
+            "z": -740
+          },
+          "yaw": 220,
+          "expr": "netral",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.12,
+            "ndcY": -0.005,
+            "depthCm": 1928.4,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.12,
+            "ndcY": 0.028,
+            "depthCm": 1924.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0.5,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "open",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8335,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_16_doors_closed",
+      "t": 66.6,
+      "shotId": "shot_16",
+      "cam": {
+        "pos": {
+          "x": -9140,
+          "y": 296,
+          "z": -2317
+        },
+        "target": {
+          "x": -8300,
+          "y": 120,
+          "z": -1000
+        },
+        "fovDeg": 57.22,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_kibo",
+          "pos": {
+            "x": -8510,
+            "y": 0,
+            "z": -740
+          },
+          "yaw": 145,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.614,
+            "ndcY": -0.036,
+            "depthCm": 1682.6,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.615,
+            "ndcY": 0.002,
+            "depthCm": 1678.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_lumi",
+          "pos": {
+            "x": -8280,
+            "y": 0,
+            "z": -710
+          },
+          "yaw": 180,
+          "expr": "netral",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": 0.248,
+            "ndcY": -0.016,
+            "depthCm": 1830.7,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": 0.248,
+            "ndcY": 0.019,
+            "depthCm": 1826.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_tegar",
+          "pos": {
+            "x": -8050,
+            "y": 0,
+            "z": -740
+          },
+          "yaw": 220,
+          "expr": "netral",
+          "motions": [
+            "reach"
+          ],
+          "blocked": false,
+          "reachFailed": false,
+          "ikResults": [],
+          "projMid": {
+            "ndcX": -0.12,
+            "ndcY": -0.005,
+            "depthCm": 1928.4,
+            "inFront": true,
+            "inFrame": true
+          },
+          "projHead": {
+            "ndcX": -0.12,
+            "ndcY": 0.028,
+            "depthCm": 1924.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8200,
+            "y": 0,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "closed",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -995
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8410,
+            "y": 74,
+            "z": -1105
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -8335,
+            "y": 74,
+            "z": -1050
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_17_start",
+      "t": 67.05,
+      "shotId": "shot_17",
+      "cam": {
+        "pos": {
+          "x": -500,
+          "y": 850,
+          "z": -3500
+        },
+        "target": {
+          "x": 400.01,
+          "y": 140,
+          "z": 0
+        },
+        "fovDeg": 65.47,
+        "farCm": 45000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 821.85,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "closed",
+            "driving": true
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 611.85,
+            "y": 74,
+            "z": 55
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 611.85,
+            "y": 74,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 611.85,
+            "y": 74,
+            "z": -55
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 686.85,
+            "y": 74,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_17_mid",
+      "t": 70,
+      "shotId": "shot_17",
+      "cam": {
+        "pos": {
+          "x": -500,
+          "y": 850,
+          "z": -3500
+        },
+        "target": {
+          "x": 1800,
+          "y": 135,
+          "z": 0
+        },
+        "fovDeg": 65.47,
+        "farCm": 45000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 2110.92,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "closed",
+            "driving": true
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 1900.92,
+            "y": 74,
+            "z": 55
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 1900.92,
+            "y": 74,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 1900.92,
+            "y": 74,
+            "z": -55
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 1975.92,
+            "y": 74,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_17_near_end",
+      "t": 72.9,
+      "shotId": "shot_17",
+      "cam": {
+        "pos": {
+          "x": -500,
+          "y": 850,
+          "z": -3500
+        },
+        "target": {
+          "x": 3199.95,
+          "y": 130,
+          "z": 0
+        },
+        "fovDeg": 65.47,
+        "farCm": 45000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 3378.15,
+            "y": 0,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "closed",
+            "driving": true
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 3168.15,
+            "y": 74,
+            "z": 55
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 3168.15,
+            "y": 74,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 3168.15,
+            "y": 74,
+            "z": -55
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 3243.15,
+            "y": 74,
+            "z": 0
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_17_cut_end",
+      "t": 73,
+      "shotId": "shot_17",
+      "cam": {
+        "pos": {
+          "x": -500,
+          "y": 850,
+          "z": -3500
+        },
+        "target": {
+          "x": 3200,
+          "y": 130,
+          "z": 0
+        },
+        "fovDeg": 65.47,
+        "farCm": 45000,
+        "ready": true,
+        "blocked": false,
+        "collisionAdjusted": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [],
+      "props": {
+        "p_truck": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 7800,
+            "y": 0,
+            "z": -800
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "cargoDoor": "closed",
+            "driving": false
+          }
+        },
+        "p_switch": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 1,
+          "pos": {
+            "x": -7200,
+            "y": 0,
+            "z": 820
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "pressed": true
+          }
+        },
+        "p_hotel": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "rot": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "owner": null,
+          "parent": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4,
+            "occupied": true,
+            "occupancyCount": 4,
+            "foldedDespiteOccupancy": true
+          }
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 7590,
+            "y": 74,
+            "z": -745
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 7590,
+            "y": 74,
+            "z": -800
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 7590,
+            "y": 74,
+            "z": -855
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_4": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "open": 0,
+          "pressed": 0,
+          "pos": {
+            "x": 7665,
+            "y": 74,
+            "z": -800
+          },
+          "rot": {
+            "x": 0,
+            "y": 90,
+            "z": 0
+          },
+          "owner": null,
+          "parent": "p_truck",
+          "custom": {
+            "owner": null,
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4,
+            "soundSource": "hotel_guests_and_receptionist_muffled",
+            "noLipSyncOnCarriers": true
+          }
+        }
+      }
+    }
+  ]
+}

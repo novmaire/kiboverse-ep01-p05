@@ -1,0 +1,4152 @@
+{
+  "executedAt": "2026-12-19T04:42:20.052Z",
+  "episodeId": "ep_kiboverse_001_kota_dilipat",
+  "framesTested": 1051,
+  "fps": 30,
+  "durationTestedSec": 35,
+  "validators": {
+    "world": {
+      "ok": true,
+      "errorCount": 0,
+      "warningCount": 0,
+      "propInstanceCount": 59,
+      "propCueCount": 28
+    },
+    "production": {
+      "ok": false,
+      "issues": [
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_kibo",
+          "message": "Bundle folder karakter permanen Kibo belum lengkap di disk (7 file hilang: characters/char-1797480322252-b4imh/character.json, characters/char-1797480322252-b4imh/manifest.json, characters/char-1797480322252-b4imh/materials/material-config.json, characters/char-1797480322252-b4imh/clothing/clothing-spec.json, characters/char-1797480322252-b4imh/accessories/accessory-spec.json, characters/char-1797480322252-b4imh/r15/r15-rig-spec.json, characters/char-1797480322252-b4imh/hair.glb). Binary rambut terverifikasi tersedia di /assets/hair/Rambut_Perak.glb (SHA-256 sama dengan Rambut_Perak.glb library). Profil terkunci Kibo tidak diubah (expression master: \"senyum\"; baseline shot episode: \"netral\")."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_banu",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"vintage_plaid_streetwear\" & tanpa GLB rambut): [Hair] Rambut cokelat tua #493B36, pendek side-part kanan, tinggi 8 cm, sisi 2 cm, matte; [Outfit] Jaket denim #527489 (panjang 58 cm, lengan 55 cm), kaus krem #E5D6BB, celana chino #71614D, sepatu kanvas #6C4435; [Aksesori] Jam tangan hitam 4 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_mira",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"yellow_blue_raglan_88\" & tanpa GLB rambut): [Hair] Bob sebahu #694637, belah tengah, panjang 28 cm dari puncak, ujung inward, matte; [Outfit] Blus mustard #B88A42 52 cm, apron kain #C5A58A 65 cm, celana navy #394858, sepatu flat #785D48; [Aksesori] Topi kanvas #E0C9A0 diameter 29 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_sinta",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"navy_hoodie_soft_wide_pants\" & tanpa GLB rambut): [Hair] Sanggul rendah hitam kecokelatan #28252A, diameter sanggul 11 cm, poni samping tipis 12 cm; [Outfit] Kardigan sage #79938A 60 cm, blouse putih gading #F2EBDB, rok lurus #4C5968 65 cm, flat hitam #30323A; [Aksesori] Kacamata rectangular #4A3A30 13 cm, Kartu staf 8x5 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_bram",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"black_ny_layered_streetwear\" & tanpa GLB rambut): [Hair] Rambut abu arang #565960 dengan pelipis #A1A4A9, side sweep rapi, tinggi 7 cm, belakang 4 cm; [Outfit] Setelan jas navy #26364F panjang 70 cm, kemeja #F3F0E9, dasi burgundy #8A3E42, celana navy #26364F, loafer #322B28; [Aksesori] Pin emas matte #C7A158 2 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_jati",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"black_flame_hoodie\" & tanpa GLB rambut): [Hair] Crop pendek #303849, tinggi 4 cm, sisi 1,5 cm (sebagian tertutup helm); [Outfit] Rompi reflektif oranye #D77E2D 60 cm strip #D8DBCA, kaus abu #555C63, celana kerja #3C4953, sepatu bot #3B332F; [Aksesori] Helm safety #E2B84B diameter 28 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_tegar",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"navy_hoodie_soft_wide_pants\" & tanpa GLB rambut): [Hair] Crew cut #50423A, tinggi 3 cm; [Outfit] Polo biru tua #355D72 58 cm, celana cargo kelabu #686B64, safety shoes #323438; [Aksesori] Topi bill kanvas #6A777D, Sabuk cokelat #6B4E39."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_dara",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"pink_sweater_baggy_denim\" & tanpa GLB rambut): [Hair] Rambut auburn #815348, lob rapi 25 cm, belah samping kiri; [Outfit] Blazer burgundy #73464B 57 cm, blouse ivory #F4EADB, celana tailored #46484F, flat #584548; [Aksesori] Jepit #D6B36C 4 cm, Name tag #D6B36C 6x2 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_rafi",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"black_ny_layered_streetwear\" & tanpa GLB rambut): [Hair] Wavy fringe #3B3330, tinggi 9 cm, poni miring 11 cm, sisi 4 cm; [Outfit] Kemeja biru muda #9EB8C6 lengan panjang 56 cm, celana charcoal #444850, loafer hitam #2D2C30; [Aksesori] Kacamata kotak gelap 14 cm, Koper abu."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_vina",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"pink_sweater_baggy_denim\" & tanpa GLB rambut): [Hair] Rambut hitam #292A31 panjang 38 cm, layer tipis dan curtain bangs, ujung matte; [Outfit] Sweater dusty rose #C18D93 55 cm, rok denim #647889 68 cm, sneakers cream #E8DBBF; [Aksesori] Sling bag hijau #7D9482 22x16 cm."
+        },
+        {
+          "severity": "error",
+          "scope": "cast",
+          "actorId": "cast_nino",
+          "message": "Aset kustom NPC belum tersedia di library aktif (menggunakan outfit sementara \"yellow_blue_raglan_88\" & tanpa GLB rambut): [Hair] Rambut pirang gelap #A38B62, messy fringe tinggi 8 cm, poni 10 cm, sisi 3 cm; [Outfit] Hoodie olive #778260 52 cm, celana pendek #675C4C 39 cm, kaus kaki gading #E6DCCA, sneakers #72828B; [Aksesori] Ransel #A7804F 30x23x12 cm."
+        },
+        {
+          "severity": "info",
+          "scope": "shot",
+          "shotId": "shot_06",
+          "message": "Shot lingkungan (0 pemeran) — valid untuk pratinjau P2.1."
+        }
+      ]
+    },
+    "camera": {
+      "ok": true,
+      "readyCount": 9,
+      "notReadyCount": 0,
+      "blockedCount": 0,
+      "warningCount": 0,
+      "errorCount": 0,
+      "warnings": []
+    }
+  },
+  "checks": {
+    "maxGroundErrCm": 0,
+    "maxPrematureCompact": 0,
+    "humanScaleChanges": 0,
+    "shot06MaxActors": 0,
+    "hotelFoldedAnytime": false,
+    "pHomeFoldRangeShot01_02": [
+      0,
+      1
+    ],
+    "pSchoolFoldRangeShot05": [
+      0,
+      1
+    ],
+    "bramExpressionsShot08": [
+      "berpikir",
+      "berbicara"
+    ],
+    "reachFailureCount": 0,
+    "blockedEventSummary": [],
+    "deterministicSeekReplay": true
+  },
+  "carryChecks": [
+    {
+      "tSec": 5,
+      "shotId": "shot_03",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -15748.22,
+        "y": 61.15,
+        "z": 548.7
+      },
+      "actorPos": {
+        "x": -15750,
+        "y": 0,
+        "z": 500
+      },
+      "distFromActorCm": 48.7
+    },
+    {
+      "tSec": 6,
+      "shotId": "shot_03",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -15626.77,
+        "y": 122.94,
+        "z": 500.51
+      },
+      "actorPos": {
+        "x": -15685,
+        "y": 0,
+        "z": 500
+      },
+      "distFromActorCm": 58.2
+    },
+    {
+      "tSec": 7,
+      "shotId": "shot_03",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -15562.12,
+        "y": 123.83,
+        "z": 500.65
+      },
+      "actorPos": {
+        "x": -15620,
+        "y": 0,
+        "z": 500
+      },
+      "distFromActorCm": 57.9
+    },
+    {
+      "tSec": 8,
+      "shotId": "shot_03",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -15496.75,
+        "y": 123.39,
+        "z": 500.31
+      },
+      "actorPos": {
+        "x": -15555,
+        "y": 0,
+        "z": 500
+      },
+      "distFromActorCm": 58.3
+    },
+    {
+      "tSec": 9,
+      "shotId": "shot_04",
+      "actorId": "cast_mira",
+      "propId": "p_box_2",
+      "propPos": {
+        "x": -14050,
+        "y": 113.4,
+        "z": 1054.38
+      },
+      "actorPos": {
+        "x": -14050,
+        "y": 0,
+        "z": 1000
+      },
+      "distFromActorCm": 54.4
+    },
+    {
+      "tSec": 10,
+      "shotId": "shot_04",
+      "actorId": "cast_mira",
+      "propId": "p_box_2",
+      "propPos": {
+        "x": -14050,
+        "y": 113.81,
+        "z": 1053.84
+      },
+      "actorPos": {
+        "x": -14050,
+        "y": 0,
+        "z": 1000
+      },
+      "distFromActorCm": 53.8
+    },
+    {
+      "tSec": 11,
+      "shotId": "shot_04",
+      "actorId": "cast_mira",
+      "propId": "p_box_2",
+      "propPos": {
+        "x": -14050,
+        "y": 115.11,
+        "z": 1053.33
+      },
+      "actorPos": {
+        "x": -14050,
+        "y": 0,
+        "z": 1000
+      },
+      "distFromActorCm": 53.3
+    },
+    {
+      "tSec": 12,
+      "shotId": "shot_04",
+      "actorId": "cast_mira",
+      "propId": "p_box_2",
+      "propPos": {
+        "x": -14050,
+        "y": 113.05,
+        "z": 1053.87
+      },
+      "actorPos": {
+        "x": -14050,
+        "y": 0,
+        "z": 1000
+      },
+      "distFromActorCm": 53.9
+    },
+    {
+      "tSec": 30,
+      "shotId": "shot_09",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -14898.22,
+        "y": 60.97,
+        "z": 558.7
+      },
+      "actorPos": {
+        "x": -14900,
+        "y": 0,
+        "z": 510
+      },
+      "distFromActorCm": 48.7
+    },
+    {
+      "tSec": 30,
+      "shotId": "shot_09",
+      "actorId": "cast_sinta",
+      "propId": "p_box_3",
+      "propPos": {
+        "x": -10898.3,
+        "y": 58.01,
+        "z": 645.03
+      },
+      "actorPos": {
+        "x": -10900,
+        "y": 0,
+        "z": 600
+      },
+      "distFromActorCm": 45.1
+    },
+    {
+      "tSec": 31,
+      "shotId": "shot_09",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -14843.04,
+        "y": 122.37,
+        "z": 510
+      },
+      "actorPos": {
+        "x": -14900,
+        "y": 0,
+        "z": 510
+      },
+      "distFromActorCm": 57
+    },
+    {
+      "tSec": 31,
+      "shotId": "shot_09",
+      "actorId": "cast_sinta",
+      "propId": "p_box_3",
+      "propPos": {
+        "x": -10843.01,
+        "y": 116.86,
+        "z": 600
+      },
+      "actorPos": {
+        "x": -10900,
+        "y": 0,
+        "z": 600
+      },
+      "distFromActorCm": 57
+    },
+    {
+      "tSec": 32,
+      "shotId": "shot_09",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -14843.59,
+        "y": 125.11,
+        "z": 510
+      },
+      "actorPos": {
+        "x": -14900,
+        "y": 0,
+        "z": 510
+      },
+      "distFromActorCm": 56.4
+    },
+    {
+      "tSec": 32,
+      "shotId": "shot_09",
+      "actorId": "cast_sinta",
+      "propId": "p_box_3",
+      "propPos": {
+        "x": -10843.39,
+        "y": 118.72,
+        "z": 600
+      },
+      "actorPos": {
+        "x": -10900,
+        "y": 0,
+        "z": 600
+      },
+      "distFromActorCm": 56.6
+    },
+    {
+      "tSec": 33,
+      "shotId": "shot_09",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -14843,
+        "y": 122.24,
+        "z": 510
+      },
+      "actorPos": {
+        "x": -14900,
+        "y": 0,
+        "z": 510
+      },
+      "distFromActorCm": 57
+    },
+    {
+      "tSec": 33,
+      "shotId": "shot_09",
+      "actorId": "cast_sinta",
+      "propId": "p_box_3",
+      "propPos": {
+        "x": -10842.99,
+        "y": 116.73,
+        "z": 600
+      },
+      "actorPos": {
+        "x": -10900,
+        "y": 0,
+        "z": 600
+      },
+      "distFromActorCm": 57
+    },
+    {
+      "tSec": 34,
+      "shotId": "shot_09",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -14843.31,
+        "y": 123.42,
+        "z": 510
+      },
+      "actorPos": {
+        "x": -14900,
+        "y": 0,
+        "z": 510
+      },
+      "distFromActorCm": 56.7
+    },
+    {
+      "tSec": 34,
+      "shotId": "shot_09",
+      "actorId": "cast_sinta",
+      "propId": "p_box_3",
+      "propPos": {
+        "x": -10843.2,
+        "y": 117.81,
+        "z": 600
+      },
+      "actorPos": {
+        "x": -10900,
+        "y": 0,
+        "z": 600
+      },
+      "distFromActorCm": 56.8
+    },
+    {
+      "tSec": 35,
+      "shotId": "shot_09",
+      "actorId": "cast_banu",
+      "propId": "p_box_1",
+      "propPos": {
+        "x": -14842.58,
+        "y": 123.81,
+        "z": 510
+      },
+      "actorPos": {
+        "x": -14900,
+        "y": 0,
+        "z": 510
+      },
+      "distFromActorCm": 57.4
+    },
+    {
+      "tSec": 35,
+      "shotId": "shot_09",
+      "actorId": "cast_sinta",
+      "propId": "p_box_3",
+      "propPos": {
+        "x": -10856.98,
+        "y": 111.82,
+        "z": 624.2
+      },
+      "actorPos": {
+        "x": -10900,
+        "y": 0,
+        "z": 600
+      },
+      "distFromActorCm": 49.4
+    }
+  ],
+  "momentSnapshots": [
+    {
+      "label": "shot_01_start",
+      "t": 0,
+      "shotId": "shot_01",
+      "cam": {
+        "pos": {
+          "x": -17250,
+          "y": 420,
+          "z": -150
+        },
+        "target": {
+          "x": -15800,
+          "y": 265,
+          "z": 1150
+        },
+        "fovDeg": 69.39,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -16400,
+            "y": 0,
+            "z": 580
+          },
+          "yaw": 45,
+          "expr": "senang",
+          "motions": [
+            "idle"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.054,
+            "ndcY": -0.303,
+            "depthCm": 1142.8,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8500,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8440,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8380,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_01_mid",
+      "t": 1.5,
+      "shotId": "shot_01",
+      "cam": {
+        "pos": {
+          "x": -17150,
+          "y": 400,
+          "z": -75
+        },
+        "target": {
+          "x": -15800,
+          "y": 265,
+          "z": 1150
+        },
+        "fovDeg": 69.39,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -16400,
+            "y": 0,
+            "z": 580
+          },
+          "yaw": 45,
+          "expr": "senang",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.048,
+            "ndcY": -0.335,
+            "depthCm": 1015.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": true,
+          "fold": 0.372,
+          "compact": 0,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8500,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8440,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8380,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_01_end",
+      "t": 2.9,
+      "shotId": "shot_01",
+      "cam": {
+        "pos": {
+          "x": -17050.03,
+          "y": 380.01,
+          "z": -0.02
+        },
+        "target": {
+          "x": -15800,
+          "y": 265,
+          "z": 1150
+        },
+        "fovDeg": 69.39,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -16400,
+            "y": 0,
+            "z": 580
+          },
+          "yaw": 45,
+          "expr": "senang",
+          "motions": [
+            "point"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.038,
+            "ndcY": -0.375,
+            "depthCm": 888.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": true,
+          "fold": 0.9,
+          "compact": 0.818,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8500,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8440,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8380,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_02_mid",
+      "t": 4,
+      "shotId": "shot_02",
+      "cam": {
+        "pos": {
+          "x": -16671,
+          "y": 195,
+          "z": 209
+        },
+        "target": {
+          "x": -15800,
+          "y": 40,
+          "z": 1150
+        },
+        "fovDeg": 54.43,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -16180,
+            "y": 0,
+            "z": 980
+          },
+          "yaw": 70,
+          "expr": "senang",
+          "motions": [
+            "bend"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.624,
+            "ndcY": 0.008,
+            "depthCm": 905.4,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8440,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8380,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_03_start",
+      "t": 5.05,
+      "shotId": "shot_03",
+      "cam": {
+        "pos": {
+          "x": -15414,
+          "y": 382,
+          "z": -1879
+        },
+        "target": {
+          "x": -15150,
+          "y": 100,
+          "z": 500
+        },
+        "fovDeg": 58.72,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -15747,
+            "y": 0,
+            "z": 500
+          },
+          "yaw": 90,
+          "expr": "senang",
+          "motions": [
+            "walk",
+            "carry"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.799,
+            "ndcY": -0.013,
+            "depthCm": 2346,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15714,
+            "y": 69,
+            "z": 499
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8440,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8380,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_03_end",
+      "t": 8.95,
+      "shotId": "shot_03",
+      "cam": {
+        "pos": {
+          "x": -15414,
+          "y": 382,
+          "z": -1879
+        },
+        "target": {
+          "x": -15150,
+          "y": 100,
+          "z": 500
+        },
+        "fovDeg": 58.72,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -15493,
+            "y": 0,
+            "z": 500
+          },
+          "yaw": 90,
+          "expr": "senang",
+          "motions": [
+            "walk",
+            "carry"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.454,
+            "ndcY": -0.011,
+            "depthCm": 2373.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15461,
+            "y": 69,
+            "z": 499
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8440,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8380,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_04_mid",
+      "t": 10.5,
+      "shotId": "shot_04",
+      "cam": {
+        "pos": {
+          "x": -14520,
+          "y": 200,
+          "z": -480
+        },
+        "target": {
+          "x": -14000,
+          "y": 130,
+          "z": 1050
+        },
+        "fovDeg": 61.93,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_mira",
+          "pos": {
+            "x": -14050,
+            "y": 0,
+            "z": 1000
+          },
+          "yaw": 0,
+          "expr": "senang",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.06,
+            "ndcY": -0.046,
+            "depthCm": 1555.8,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14050,
+            "y": 115,
+            "z": 1054
+          },
+          "owner": "cast_mira",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8380,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_05_mid",
+      "t": 14,
+      "shotId": "shot_05",
+      "cam": {
+        "pos": {
+          "x": -12152,
+          "y": 364,
+          "z": -589
+        },
+        "target": {
+          "x": -10500,
+          "y": 270,
+          "z": 1850
+        },
+        "fovDeg": 65.47,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_sinta",
+          "pos": {
+            "x": -11200,
+            "y": 0,
+            "z": 1250
+          },
+          "yaw": 30,
+          "expr": "senang",
+          "motions": [
+            "wave"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.326,
+            "ndcY": -0.157,
+            "depthCm": 2064.2,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": true,
+          "fold": 0.607,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14050,
+            "y": 0,
+            "z": 1000
+          },
+          "owner": "cast_mira",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": false,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -8380,
+            "y": 0,
+            "z": -740
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_05_end",
+      "t": 15.8,
+      "shotId": "shot_05",
+      "cam": {
+        "pos": {
+          "x": -12152,
+          "y": 364,
+          "z": -589
+        },
+        "target": {
+          "x": -10500,
+          "y": 270,
+          "z": 1850
+        },
+        "fovDeg": 65.47,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_sinta",
+          "pos": {
+            "x": -11200,
+            "y": 0,
+            "z": 1250
+          },
+          "yaw": 30,
+          "expr": "senang",
+          "motions": [
+            "wave"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.326,
+            "ndcY": -0.157,
+            "depthCm": 2064.2,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14050,
+            "y": 0,
+            "z": 1000
+          },
+          "owner": "cast_mira",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_06_mid",
+      "t": 18,
+      "shotId": "shot_06",
+      "cam": {
+        "pos": {
+          "x": -8090,
+          "y": 158,
+          "z": 180
+        },
+        "target": {
+          "x": -7700,
+          "y": 160,
+          "z": 690
+        },
+        "fovDeg": 48.46,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14050,
+            "y": 0,
+            "z": 1000
+          },
+          "owner": "cast_mira",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_07_start",
+      "t": 20.1,
+      "shotId": "shot_07",
+      "cam": {
+        "pos": {
+          "x": -8342,
+          "y": 261,
+          "z": -800
+        },
+        "target": {
+          "x": -6800,
+          "y": 230,
+          "z": 1450
+        },
+        "fovDeg": 61.93,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_rafi",
+          "pos": {
+            "x": -6949,
+            "y": 0,
+            "z": 843
+          },
+          "yaw": 0,
+          "expr": "netral",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.304,
+            "ndcY": -0.114,
+            "depthCm": 2144.4,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_vina",
+          "pos": {
+            "x": -6740,
+            "y": 0,
+            "z": 804
+          },
+          "yaw": 0,
+          "expr": "senang",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.551,
+            "ndcY": -0.109,
+            "depthCm": 2230.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_nino",
+          "pos": {
+            "x": -6580,
+            "y": 0,
+            "z": 716
+          },
+          "yaw": 0,
+          "expr": "senang",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.786,
+            "ndcY": -0.108,
+            "depthCm": 2248.1,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_dara",
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 995
+          },
+          "yaw": 180,
+          "expr": "senang",
+          "motions": [
+            "wave"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.324,
+            "ndcY": -0.102,
+            "depthCm": 2354.2,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupantCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14050,
+            "y": 0,
+            "z": 1000
+          },
+          "owner": "cast_mira",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_07_end",
+      "t": 24.9,
+      "shotId": "shot_07",
+      "cam": {
+        "pos": {
+          "x": -8342,
+          "y": 261,
+          "z": -800
+        },
+        "target": {
+          "x": -6800,
+          "y": 230,
+          "z": 1450
+        },
+        "fovDeg": 61.93,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_rafi",
+          "pos": {
+            "x": -6921,
+            "y": 0,
+            "z": 992
+          },
+          "yaw": 0,
+          "expr": "netral",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.207,
+            "ndcY": -0.106,
+            "depthCm": 2283.4,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_vina",
+          "pos": {
+            "x": -6740,
+            "y": 0,
+            "z": 991
+          },
+          "yaw": 0,
+          "expr": "senang",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.384,
+            "ndcY": -0.101,
+            "depthCm": 2384.9,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_nino",
+          "pos": {
+            "x": -6580,
+            "y": 0,
+            "z": 989
+          },
+          "yaw": 0,
+          "expr": "senang",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.529,
+            "ndcY": -0.096,
+            "depthCm": 2473.8,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_dara",
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 995
+          },
+          "yaw": 180,
+          "expr": "senang",
+          "motions": [
+            "wave"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.324,
+            "ndcY": -0.102,
+            "depthCm": 2354.2,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14050,
+            "y": 0,
+            "z": 1000
+          },
+          "owner": "cast_mira",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_08_mid",
+      "t": 27.5,
+      "shotId": "shot_08",
+      "cam": {
+        "pos": {
+          "x": -13181,
+          "y": 334,
+          "z": -3477
+        },
+        "target": {
+          "x": -12300,
+          "y": 140,
+          "z": -1450
+        },
+        "fovDeg": 58.72,
+        "farCm": 35000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_bram",
+          "pos": {
+            "x": -12300,
+            "y": 0,
+            "z": -1380
+          },
+          "yaw": 180,
+          "expr": "berbicara",
+          "motions": [
+            "talk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.039,
+            "ndcY": -0.034,
+            "depthCm": 2287,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -12600,
+            "y": 0,
+            "z": -1900
+          },
+          "yaw": 0,
+          "expr": "netral",
+          "motions": [
+            "idle"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.179,
+            "ndcY": -0.101,
+            "depthCm": 1692.8,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_mira",
+          "pos": {
+            "x": -12400,
+            "y": 0,
+            "z": -2070
+          },
+          "yaw": 0,
+          "expr": "netral",
+          "motions": [
+            "nod"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.304,
+            "ndcY": -0.113,
+            "depthCm": 1616.9,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_sinta",
+          "pos": {
+            "x": -12180,
+            "y": 0,
+            "z": -1970
+          },
+          "yaw": 0,
+          "expr": "curiga",
+          "motions": [
+            "cross_arms"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.558,
+            "ndcY": -0.086,
+            "depthCm": 1795.6,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_jati",
+          "pos": {
+            "x": -11970,
+            "y": 0,
+            "z": -1900
+          },
+          "yaw": 340,
+          "expr": "netral",
+          "motions": [
+            "idle"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.784,
+            "ndcY": -0.068,
+            "depthCm": 1943,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14900,
+            "y": 0,
+            "z": 510
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14620,
+            "y": 0,
+            "z": 580
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "zone": "OLD"
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_09_start",
+      "t": 30.1,
+      "shotId": "shot_09",
+      "cam": {
+        "pos": {
+          "x": -11000,
+          "y": 5629,
+          "z": -23685.96
+        },
+        "target": {
+          "x": -11000,
+          "y": 300,
+          "z": 0
+        },
+        "fovDeg": 83.97,
+        "farCm": 55000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -14900,
+            "y": 0,
+            "z": 510
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.31,
+            "ndcY": -0.004,
+            "depthCm": 24821.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_mira",
+          "pos": {
+            "x": -14595,
+            "y": 0,
+            "z": 510
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.286,
+            "ndcY": -0.004,
+            "depthCm": 24821.7,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_sinta",
+          "pos": {
+            "x": -10900,
+            "y": 0,
+            "z": 600
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.008,
+            "ndcY": -0.003,
+            "depthCm": 24909.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14843,
+            "y": 123,
+            "z": 510
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14620,
+            "y": 0,
+            "z": 580
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10842,
+            "y": 118,
+            "z": 600
+          },
+          "owner": "cast_sinta",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "occupancyStatus": "empty",
+            "occupantCount": 0
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "occupancyStatus": "empty",
+            "occupantCount": 0
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "occupancyStatus": "empty",
+            "occupantCount": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_09_mid",
+      "t": 32.5,
+      "shotId": "shot_09",
+      "cam": {
+        "pos": {
+          "x": -11000,
+          "y": 5652,
+          "z": -23122
+        },
+        "target": {
+          "x": -11000,
+          "y": 300,
+          "z": 0
+        },
+        "fovDeg": 83.97,
+        "farCm": 55000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -14900,
+            "y": 0,
+            "z": 510
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.317,
+            "ndcY": -0.004,
+            "depthCm": 24277.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_mira",
+          "pos": {
+            "x": -14470,
+            "y": 0,
+            "z": 510
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.282,
+            "ndcY": -0.004,
+            "depthCm": 24277.5,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_sinta",
+          "pos": {
+            "x": -10900,
+            "y": 0,
+            "z": 600
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.008,
+            "ndcY": -0.003,
+            "depthCm": 24365.2,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14843,
+            "y": 124,
+            "z": 510
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14620,
+            "y": 0,
+            "z": 580
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10843,
+            "y": 118,
+            "z": 600
+          },
+          "owner": "cast_sinta",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "occupancyStatus": "empty",
+            "occupantCount": 0
+          }
+        },
+        "p_old_module_02": {
+          "vis": true,
+          "fold": 0.987,
+          "compact": 1,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "occupancyStatus": "empty",
+            "occupantCount": 0
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "occupancyStatus": "empty",
+            "occupantCount": 0
+          }
+        }
+      }
+    },
+    {
+      "label": "shot_09_end",
+      "t": 34.9,
+      "shotId": "shot_09",
+      "cam": {
+        "pos": {
+          "x": -11000,
+          "y": 5675,
+          "z": -22558.04
+        },
+        "target": {
+          "x": -11000,
+          "y": 300,
+          "z": 0
+        },
+        "fovDeg": 83.97,
+        "farCm": 55000,
+        "ready": true,
+        "blocked": false,
+        "warnings": []
+      },
+      "lighting": {
+        "profileId": "siang_outdoor",
+        "fogNearCm": 42160,
+        "fogFarCm": 136400
+      },
+      "actors": [
+        {
+          "id": "cast_banu",
+          "pos": {
+            "x": -14900,
+            "y": 0,
+            "z": 510
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.325,
+            "ndcY": -0.004,
+            "depthCm": 23734.3,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_mira",
+          "pos": {
+            "x": -14345,
+            "y": 0,
+            "z": 510
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "walk"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": 0.278,
+            "ndcY": -0.004,
+            "depthCm": 23734.3,
+            "inFront": true,
+            "inFrame": true
+          }
+        },
+        {
+          "id": "cast_sinta",
+          "pos": {
+            "x": -10900,
+            "y": 0,
+            "z": 600
+          },
+          "yaw": 90,
+          "expr": "netral",
+          "motions": [
+            "carry"
+          ],
+          "blocked": false,
+          "blockedBy": [],
+          "proj": {
+            "ndcX": -0.008,
+            "ndcY": -0.003,
+            "depthCm": 23821.9,
+            "inFront": true,
+            "inFrame": true
+          }
+        }
+      ],
+      "props": {
+        "p_home": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -15800,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_store": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -14000,
+            "y": 0,
+            "z": 1150
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open",
+            "foldRatio": 0
+          }
+        },
+        "p_school": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -10500,
+            "y": 0,
+            "z": 1850
+          },
+          "owner": null,
+          "custom": {
+            "foldState": "open"
+          }
+        },
+        "p_hotel": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -6800,
+            "y": 0,
+            "z": 1450
+          },
+          "owner": null,
+          "custom": {
+            "occupied": true,
+            "occupants": "cast_dara,cast_rafi,cast_vina,cast_nino",
+            "occupancyCount": 4
+          }
+        },
+        "p_warning": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -7700,
+            "y": 0,
+            "z": 690
+          },
+          "owner": null,
+          "custom": null
+        },
+        "p_box_1": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14843,
+            "y": 124,
+            "z": 510
+          },
+          "owner": "cast_banu",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_2": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14620,
+            "y": 0,
+            "z": 580
+          },
+          "owner": null,
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_box_3": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -10842,
+            "y": 119,
+            "z": 600
+          },
+          "owner": "cast_sinta",
+          "custom": {
+            "owner": null
+          }
+        },
+        "p_old_module_01": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -18000,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "occupancyStatus": "empty",
+            "occupantCount": 0
+          }
+        },
+        "p_old_module_02": {
+          "vis": false,
+          "fold": 1,
+          "compact": 1,
+          "pos": {
+            "x": -16200,
+            "y": 0,
+            "z": -2900
+          },
+          "owner": null,
+          "custom": {
+            "occupancyStatus": "empty",
+            "occupantCount": 0
+          }
+        },
+        "p_old_module_03": {
+          "vis": true,
+          "fold": 0,
+          "compact": 0,
+          "pos": {
+            "x": -14500,
+            "y": 0,
+            "z": -3000
+          },
+          "owner": null,
+          "custom": {
+            "occupancyStatus": "empty",
+            "occupantCount": 0
+          }
+        }
+      }
+    }
+  ]
+}
